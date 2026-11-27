@@ -9,35 +9,22 @@ public class PlayerCharacterMovement : MonoBehaviour
     [SerializeField] float sprintSpeed = 7f;
     [SerializeField] float gravity = -20f;
 
-    [Header("Stamina")]
-    [SerializeField] float maxStamina = 100f;
-    [SerializeField] float drainRate = 20f;
-    [SerializeField] float regenRate = 15f;
-
     CharacterController _controller;
-    float _stamina;
+    PlayerStamina _stamina;
     float _fallSpeed;
 
     void Awake()
     {
         _controller = GetComponent<CharacterController>();
-        _stamina = maxStamina;
+        _stamina = GetComponent<PlayerStamina>();
     }
     void Update()
     {
         bool isMoving = input.Move != Vector2.zero;
-        bool isSprinting = input.SprintHeld && isMoving && _stamina > 0f;
-
-        if (isSprinting)
-        {
-            _stamina -= drainRate * Time.deltaTime;
-        }
-        else
-        {
-            _stamina += regenRate * Time.deltaTime;
-        }
-        _stamina = Mathf.Clamp(_stamina, 0f, maxStamina);
-
+        bool isSprinting = input.SprintHeld && isMoving && _stamina.HasStamina;
+        
+        _stamina.Tick(isSprinting);
+       
         Vector3 direction = transform.right * input.Move.x + transform.forward * input.Move.y;
         direction = Vector3.ClampMagnitude(direction, 1f);
         float speed = isSprinting?sprintSpeed : walkSpeed;

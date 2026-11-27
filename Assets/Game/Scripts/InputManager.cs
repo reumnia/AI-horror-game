@@ -6,7 +6,6 @@ using static GameInputAction;
 public class InputManager : MonoBehaviour, IPlayerActions
 {
     private GameInputAction _inputAction;
-    internal object look;
 
     public Vector2 Move{ get; private set;}
     public Vector2 Look{ get; private set;}

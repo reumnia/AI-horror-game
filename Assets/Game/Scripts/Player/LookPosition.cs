@@ -4,8 +4,8 @@ public class LookPosition : MonoBehaviour
 {
     [SerializeField] InputManager input;
     [SerializeField] Transform cameraPivot;
-    [SerializeField] float sensitivity = 0.1f;
-    [SerializeField] float maxLookAngle = 85f;
+    [SerializeField] float sensitivity = 0.5f;
+    [SerializeField] float maxLookAngle = 65f;
 
     float pitch;
 

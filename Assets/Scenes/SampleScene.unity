@@ -399,6 +399,7 @@ GameObject:
   - component: {fileID: 637726689}
   - component: {fileID: 637726690}
   - component: {fileID: 637726691}
+  - component: {fileID: 637726692}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -462,7 +463,7 @@ MonoBehaviour:
   input: {fileID: 58648807}
   cameraPivot: {fileID: 1883700633}
   sensitivity: 0.5
-  maxLookAngle: 85
+  maxLookAngle: 70
 --- !u!114 &637726691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -477,11 +478,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   input: {fileID: 58648807}
   walkSpeed: 3
-  sprintSpeed: 6
+  sprintSpeed: 7
   gravity: -20
+--- !u!114 &637726692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 637726687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d12d72f5ee8748e090301f52b4baceb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
   maxStamina: 100
   drainRate: 20
   regenRate: 15
+  recoverThreshold: 0.2
+  regenDelay: 1
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -649,7 +664,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1883700633}
-  - component: {fileID: 1883700634}
   m_Layer: 0
   m_Name: LookPosition
   m_TagString: Untagged
@@ -672,22 +686,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 637726688}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1883700634
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1883700632}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1734c1b3965d54d6d80f9c525d4bdd4e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  input: {fileID: 58648807}
-  cameraPivot: {fileID: 2013352981}
-  sensitivity: 0.5
-  maxLookAngle: 85
 --- !u!1 &2013352977
 GameObject:
   m_ObjectHideFlags: 0
