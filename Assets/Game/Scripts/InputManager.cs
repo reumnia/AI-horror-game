@@ -1,12 +1,13 @@
 
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using static GameInputAction;
 
 public class InputManager : MonoBehaviour, IPlayerActions
 {
+    public UnityEvent OnInteractInput;
     private GameInputAction _inputAction;
-
     public Vector2 Move{ get; private set;}
     public Vector2 Look{ get; private set;}
     public bool SprintHeld{ get; private set;}
@@ -27,7 +28,7 @@ public class InputManager : MonoBehaviour, IPlayerActions
     {
         if (context.performed)
         {
-            Debug.Log("Interact");
+            OnInteractInput?.Invoke();
         }
     }
 }
