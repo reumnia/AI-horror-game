@@ -1,3 +1,4 @@
+using NUnit.Framework;
 using UnityEngine;
 
 public class PlayerCharacterMovement : MonoBehaviour
@@ -9,16 +10,20 @@ public class PlayerCharacterMovement : MonoBehaviour
     [SerializeField] float sprintSpeed = 7f;
     [SerializeField] float gravity = -20f;
 
-    CharacterController _controller;
-    PlayerStamina _stamina;
-    float _fallSpeed;
-
-    void Awake()
+    private CharacterController _controller;
+    private PlayerStamina _stamina;
+    private float _fallSpeed;
+    public bool Enabled { get; private set; }
+    public void SetEnabled(bool isEnabled)
+    {
+        Enabled = isEnabled;
+    }
+    private void Awake()
     {
         _controller = GetComponent<CharacterController>();
         _stamina = GetComponent<PlayerStamina>();
     }
-    void Update()
+    private void Update()
     {
         bool isMoving = input.Move != Vector2.zero;
         bool isSprinting = input.SprintHeld && isMoving && _stamina.HasStamina;

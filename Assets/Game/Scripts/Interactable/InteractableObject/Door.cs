@@ -12,21 +12,31 @@ public abstract class Door : MonoBehaviour, IInteractable
     protected bool _isOpen;
     public UnityEvent OnDoorOpen;
     public UnityEvent OnDoorClose;
+    protected bool _isAnimating;
     public string Name => _name;
+    public bool IsAnimating => _isAnimating;
     [ContextMenu("Interact Door")]
     public void Interact(PlayerCharacter playerCharacter)
     {
-        if (_isLocked)
+        if (_isLocked == true)
         {
-            return;
-        }
-        if (_isOpen)
-        {
-            Close();
+            bool hasKey = playerCharacter.Inventory.CheckItemExists(_keyID);
+            if (hasKey == true)
+            {
+                _isLocked = false;
+                Open();
+            }
         }
         else
         {
-            Open();
+            if (_isOpen == true)
+            {
+                Close();
+            }
+            else
+            {
+                Open();
+            }
         }
     }
 

@@ -1,12 +1,35 @@
 using UnityEngine;
-
 public class PlayerCharacter : MonoBehaviour
 {
-    [SerializeField] public PlayerCharacterMovement _movement;
-    [SerializeField] public PlayerStamina _stamina;
-    [SerializeField] public InventoryManager _inventory;
+    [SerializeField] private PlayerCharacterMovement _movement;
+    [SerializeField] private PlayerStamina _stamina;
+    [SerializeField] private InventoryManager _inventory;
+    [SerializeField] private CameraManager _camera;
 
     public PlayerCharacterMovement Movement => _movement;
     public PlayerStamina Stamina => _stamina;
     public InventoryManager Inventory => _inventory;
+    public CameraManager Camera => _camera;
+    private CharacterController _controller;
+    public HideCloset CurrentHideSpot {get; private set;}
+    public bool IsHiding { get; private set; }
+    private void Awake()
+    {
+        _controller = GetComponent<CharacterController>();
+    }
+    private void Update()
+    {
+        if (!Movement.enabled) Stamina.Tick(false);
+    }
+    public void SetIsHiding(bool isHiding, HideCloset spot = null)
+    {
+        IsHiding = isHiding;
+        CurrentHideSpot = isHiding ? spot : null;
+    }
+    public void SetControlEnabled(bool isEnabled)
+    {
+        Movement.enabled = isEnabled;
+        _controller.enabled = isEnabled;
+        Camera.SetCameraInputEnabled(isEnabled);
+    }
 }

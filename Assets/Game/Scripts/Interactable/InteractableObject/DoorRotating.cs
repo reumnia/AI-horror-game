@@ -25,17 +25,18 @@ private Coroutine _rotateRoutine;
     }
     private IEnumerator RotateDoor(float targetAngle)
     {
+        _isAnimating = true;
         float startAngle = _doorTransform.localEulerAngles.y;
         float time = 0f;
 
         while(time < _duration)
         {
             time += Time.deltaTime;
-            float t = Mathf.Clamp01(time/_duration);
-            float angle = Mathf.LerpAngle(startAngle, targetAngle, t);
-            _doorTransform.localRotation = Quaternion.Euler(0f, angle, 0f);
+            float t = Mathf.Clamp01(time / _duration);
+            _doorTransform.localRotation = Quaternion.Euler(0f, Mathf.LerpAngle(startAngle, targetAngle, t), 0f);
             yield return null;
         }
         _doorTransform.localRotation = Quaternion.Euler(0f, targetAngle, 0f);
+        _isAnimating = false;
     }
 }
