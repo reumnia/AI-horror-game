@@ -49,22 +49,26 @@
     <Analyzer Include="/Applications/Unity/Hub/Editor/6000.0.85f2/Unity.app/Contents/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets/Game/Scripts/Flashlight/Battery.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/Pickable/Item/Item.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/IInteractable.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/HideCloset/HideCloset.cs" />
-    <Compile Include="Assets/Game/Scripts/Interactable/RigidBodyForItem.cs" />
+    <Compile Include="Assets/Game/Scripts/Interactable/DrawerContents/RigidBodyForItem.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/InteractableObject/DoorSliding.cs" />
     <Compile Include="Assets/Game/Scripts/Player/PlayerStamina.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/IPickable.cs" />
+    <Compile Include="Assets/Game/Scripts/Player/CrosshairUI.cs" />
     <Compile Include="Assets/Game/Scripts/Player/LookPosition.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/InteractableObject/DoorRotating.cs" />
     <Compile Include="Assets/TutorialInfo/Scripts/Readme.cs" />
     <Compile Include="Assets/Game/Scripts/Camera/CameraManager.cs" />
     <Compile Include="Assets/Game/Scripts/Player/PlayerCharacter.cs" />
+    <Compile Include="Assets/Game/Scripts/Flashlight/Flashlight.cs" />
     <Compile Include="Assets/Game/Input/GameInputAction.cs" />
     <Compile Include="Assets/Game/Scripts/Inventory/InventoryManager.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/InteractDetector.cs" />
     <Compile Include="Assets/Game/Scripts/Player/PlayerCharacterMovement.cs" />
+    <Compile Include="Assets/Game/Scripts/Interactable/DrawerContents/DrawerContents.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/Pickable/Item/ItemData.cs" />
     <Compile Include="Assets/Game/Scripts/InputManager.cs" />
     <Compile Include="Assets/Game/Scripts/Interactable/InteractableObject/Door.cs" />
@@ -1261,6 +1265,10 @@
     </Reference>
     <Reference Include="Unity.VisualScripting.State">
       <HintPath>Library/ScriptAssemblies/Unity.VisualScripting.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Sprite.Editor">
+      <HintPath>Library/ScriptAssemblies/Unity.2D.Sprite.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">

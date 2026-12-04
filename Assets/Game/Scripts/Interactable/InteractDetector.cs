@@ -11,6 +11,7 @@ public class InteractDetector : MonoBehaviour
     [SerializeField] private LayerMask _interactableLayer;
     private Transform _cameraTransform;
     private IInteractable _detectedInteractableObject;
+    public IInteractable Detected => _detectedInteractableObject;
     private void Awake()
     {
         if (Camera.main != null)

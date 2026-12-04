@@ -7,6 +7,7 @@ using static GameInputAction;
 public class InputManager : MonoBehaviour, IPlayerActions
 {
     public UnityEvent OnInteractInput;
+    public UnityEvent OnFlashlightInput;
     private GameInputAction _inputAction;
     public Vector2 Move{ get; private set;}
     public Vector2 Look{ get; private set;}
@@ -29,6 +30,14 @@ public class InputManager : MonoBehaviour, IPlayerActions
         if (context.performed)
         {
             OnInteractInput?.Invoke();
+        }
+    }
+
+    public void OnFlashlight(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            OnFlashlightInput?.Invoke();
         }
     }
 }

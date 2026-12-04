@@ -39,6 +39,12 @@ public abstract class Door : MonoBehaviour, IInteractable
             }
         }
     }
+    public bool CanInteract(PlayerCharacter playerCharacter)
+    {
+        if (_isLocked)
+           return playerCharacter.Inventory.CheckItemExists(_keyID);
+        return true;
+    }
 
     public virtual void Open()
     {

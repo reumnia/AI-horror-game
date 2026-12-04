@@ -12,6 +12,11 @@ public class HideCloset : MonoBehaviour, IInteractable
     private PlayerCharacter _hidingPlayer;
     private Coroutine _routine;
     private void OnDisable() => _routine = null;
+
+    public bool CanInteract(PlayerCharacter playerCharacter)
+    {
+        return _routine == null && _hidePosition != null && _unhidePosition != null && _door != null;
+    }
    
     public void Interact(PlayerCharacter playerCharacter)
     {

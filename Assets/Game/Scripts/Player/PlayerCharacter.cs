@@ -5,7 +5,9 @@ public class PlayerCharacter : MonoBehaviour
     [SerializeField] private PlayerStamina _stamina;
     [SerializeField] private InventoryManager _inventory;
     [SerializeField] private CameraManager _camera;
+    [SerializeField] private Flashlight _flashlight;
 
+    public Flashlight Flashlight => _flashlight;
     public PlayerCharacterMovement Movement => _movement;
     public PlayerStamina Stamina => _stamina;
     public InventoryManager Inventory => _inventory;
