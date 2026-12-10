@@ -15,6 +15,10 @@ public class PlayerCharacter : MonoBehaviour
     private CharacterController _controller;
     public HideCloset CurrentHideSpot {get; private set;}
     public bool IsHiding { get; private set; }
+    public void Death()
+    {
+        Debug.Log("Lose!");
+    }
     private void Awake()
     {
         _controller = GetComponent<CharacterController>();
