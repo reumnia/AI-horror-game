@@ -34,7 +34,7 @@ MonoBehaviour:
   - rid: 1284851027505316415
   - rid: 1284851027505316461
   - rid: 1284851039440994363
-  m_VersionTimestamp: 639325383470857000
+  m_VersionTimestamp: 639325594544863750
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 8920620949807142730}
   m_RuntimeGraph: {fileID: 3156939943558047925}
@@ -510,9 +510,9 @@ MonoBehaviour:
         m_NodeModel:
           rid: 1284850997863383360
         m_Connections:
+        - rid: 1284851027505316064
         - rid: 1284850997863383680
         - rid: 1284850997863383757
-        - rid: 1284851027505316064
     - rid: 1284850997863383366
       type: {class: AbortNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
@@ -1019,7 +1019,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: 2.5
+        m_Value: 2
     - rid: 1284850997863383770
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -1027,7 +1027,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: 1.1
+        m_Value: 0.5
     - rid: 1284850997863383771
       type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -1035,7 +1035,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: SpeedMagnitude
+        m_Value: Velocity
     - rid: 1284850997863383772
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -1204,7 +1204,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: 3
+        m_Value: 1
     - rid: 1284850997863383976
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -1220,7 +1220,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: SpeedMagnitude
+        m_Value: Velocity
     - rid: 1284850997863383978
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -2178,8 +2178,8 @@ MonoBehaviour:
           rid: 1284850997863383246
         BlackboardGroupReferences: []
         Root:
-          rid: 1284851045316165824
-        m_VersionTimestamp: 639325383470857000
+          rid: 1284851050257842495
+        m_VersionTimestamp: 639325594544863750
     - rid: 1284850997863383246
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -2244,191 +2244,7 @@ MonoBehaviour:
           m_Value1: 436950419891436230
         Name: LastSeenPosition
         m_Value: {x: 0, y: 0, z: 0}
-    - rid: 1284851045316165770
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165771
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165772
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165773
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165777
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165778
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165779
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165780
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165781
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
-    - rid: 1284851045316165782
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1.5
-    - rid: 1284851045316165783
-      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: SpeedMagnitude
-    - rid: 1284851045316165784
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165785
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165786
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 2
-    - rid: 1284851045316165787
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 8
-    - rid: 1284851045316165789
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165790
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165792
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 2.5
-    - rid: 1284851045316165793
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1.1
-    - rid: 1284851045316165794
-      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: SpeedMagnitude
-    - rid: 1284851045316165795
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165796
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.NavigateToTargetAction/TargetPositionMode, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 1284851045316165797
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 1284851045316165824
+    - rid: 1284851050257842495
       type: {class: ParallelAllComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2439,10 +2255,10 @@ MonoBehaviour:
         m_Parent:
           rid: -2
         m_Children:
-        - rid: 1284851045316165825
-        - rid: 1284851045316165826
+        - rid: 1284851050257842496
+        - rid: 1284851050257842497
         m_RegisteredObservers: []
-    - rid: 1284851045316165825
+    - rid: 1284851050257842496
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2451,12 +2267,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165824
+          rid: 1284851050257842495
         m_Child:
-          rid: 1284851045316165827
+          rid: 1284851050257842498
         Repeat: 1
         AllowMultipleRepeatsPerTick: 0
-    - rid: 1284851045316165826
+    - rid: 1284851050257842497
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2465,12 +2281,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165824
+          rid: 1284851050257842495
         m_Child:
-          rid: 1284851045316165828
+          rid: 1284851050257842499
         Repeat: 1
         AllowMultipleRepeatsPerTick: 0
-    - rid: 1284851045316165827
+    - rid: 1284851050257842498
       type: {class: ParallelAllComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2479,13 +2295,13 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165825
+          rid: 1284851050257842496
         m_Children:
-        - rid: 1284851045316165829
-        - rid: 1284851045316165830
-        - rid: 1284851045316165831
+        - rid: 1284851050257842500
+        - rid: 1284851050257842501
+        - rid: 1284851050257842502
         m_RegisteredObservers: []
-    - rid: 1284851045316165828
+    - rid: 1284851050257842499
       type: {class: SelectorComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2494,12 +2310,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165826
+          rid: 1284851050257842497
         m_Children:
-        - rid: 1284851045316165832
-        - rid: 1284851045316165833
+        - rid: 1284851050257842503
+        - rid: 1284851050257842504
         m_RegisteredObservers: []
-    - rid: 1284851045316165829
+    - rid: 1284851050257842500
       type: {class: SetCanSeeTargetAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2508,12 +2324,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165827
+          rid: 1284851050257842498
         CanSeeTarget:
           rid: 1284851027505316371
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165830
+    - rid: 1284851050257842501
       type: {class: SetLastSeenPositionFromAIAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2522,12 +2338,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165827
+          rid: 1284851050257842498
         LastSeenPosition:
           rid: 1284851027505316373
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165831
+    - rid: 1284851050257842502
       type: {class: SetTargetIsHidingAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2536,12 +2352,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165827
+          rid: 1284851050257842498
         TargetIsHiding:
           rid: 1284851027505316372
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165832
+    - rid: 1284851050257842503
       type: {class: AbortModifier, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2550,15 +2366,15 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165828
+          rid: 1284851050257842499
         m_Child:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         m_Conditions:
-        - rid: 1284851045316165835
-        - rid: 1284851045316165836
+        - rid: 1284851050257842506
+        - rid: 1284851050257842507
         m_RequiresAllConditions: 1
         m_ObserverType: 0
-    - rid: 1284851045316165833
+    - rid: 1284851050257842504
       type: {class: AbortModifier, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2567,15 +2383,15 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165828
+          rid: 1284851050257842499
         m_Child:
-          rid: 1284851045316165837
+          rid: 1284851050257842508
         m_Conditions:
-        - rid: 1284851045316165838
-        - rid: 1284851045316165839
+        - rid: 1284851050257842509
+        - rid: 1284851050257842510
         m_RequiresAllConditions: 1
         m_ObserverType: 0
-    - rid: 1284851045316165834
+    - rid: 1284851050257842505
       type: {class: SequenceComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2584,15 +2400,15 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165832
+          rid: 1284851050257842503
         m_Children:
-        - rid: 1284851045316165840
-        - rid: 1284851045316165841
-        - rid: 1284851045316165842
-        - rid: 1284851045316165843
-        - rid: 1284851045316165844
+        - rid: 1284851050257842511
+        - rid: 1284851050257842512
+        - rid: 1284851050257842513
+        - rid: 1284851050257842514
+        - rid: 1284851050257842515
         m_RegisteredObservers: []
-    - rid: 1284851045316165835
+    - rid: 1284851050257842506
       type: {class: VariableComparisonCondition, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         Graph:
@@ -2600,10 +2416,10 @@ MonoBehaviour:
         Variable:
           rid: 1284851027505316371
         Operator:
-          rid: 1284851045316165770
+          rid: 1284851050257842516
         ComparisonValue:
-          rid: 1284851045316165771
-    - rid: 1284851045316165836
+          rid: 1284851050257842517
+    - rid: 1284851050257842507
       type: {class: VariableComparisonCondition, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         Graph:
@@ -2611,10 +2427,10 @@ MonoBehaviour:
         Variable:
           rid: 1284851027505316372
         Operator:
-          rid: 1284851045316165772
+          rid: 1284851050257842518
         ComparisonValue:
-          rid: 1284851045316165773
-    - rid: 1284851045316165837
+          rid: 1284851050257842519
+    - rid: 1284851050257842508
       type: {class: SequenceComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2623,13 +2439,13 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165833
+          rid: 1284851050257842504
         m_Children:
-        - rid: 1284851045316165845
-        - rid: 1284851045316165846
-        - rid: 1284851045316165847
+        - rid: 1284851050257842520
+        - rid: 1284851050257842521
+        - rid: 1284851050257842522
         m_RegisteredObservers: []
-    - rid: 1284851045316165838
+    - rid: 1284851050257842509
       type: {class: VariableComparisonCondition, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         Graph:
@@ -2637,10 +2453,10 @@ MonoBehaviour:
         Variable:
           rid: 1284851027505316371
         Operator:
-          rid: 1284851045316165777
+          rid: 1284851050257842523
         ComparisonValue:
-          rid: 1284851045316165778
-    - rid: 1284851045316165839
+          rid: 1284851050257842524
+    - rid: 1284851050257842510
       type: {class: VariableComparisonCondition, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         Graph:
@@ -2648,10 +2464,10 @@ MonoBehaviour:
         Variable:
           rid: 1284851027505316372
         Operator:
-          rid: 1284851045316165779
+          rid: 1284851050257842525
         ComparisonValue:
-          rid: 1284851045316165780
-    - rid: 1284851045316165840
+          rid: 1284851050257842526
+    - rid: 1284851050257842511
       type: {class: ValidateNavMeshAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2660,10 +2476,10 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165841
+    - rid: 1284851050257842512
       type: {class: NavigateToLocationAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2672,22 +2488,22 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         Agent:
           rid: 1284851027505316368
         Location:
           rid: 1284851027505316373
         Speed:
-          rid: 1284851045316165781
+          rid: 1284851050257842527
         DistanceThreshold:
-          rid: 1284851045316165782
+          rid: 1284851050257842528
         AnimatorSpeedParam:
-          rid: 1284851045316165783
+          rid: 1284851050257842529
         SlowDownDistance:
-          rid: 1284851045316165784
+          rid: 1284851050257842530
         FailIfUnreachable:
-          rid: 1284851045316165785
-    - rid: 1284851045316165842
+          rid: 1284851050257842531
+    - rid: 1284851050257842513
       type: {class: WaitUntilReachDestinationAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2696,10 +2512,10 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165843
+    - rid: 1284851050257842514
       type: {class: WaitRangeAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2708,12 +2524,12 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         Min:
-          rid: 1284851045316165786
+          rid: 1284851050257842532
         Max:
-          rid: 1284851045316165787
-    - rid: 1284851045316165844
+          rid: 1284851050257842533
+    - rid: 1284851050257842515
       type: {class: DespawnAiAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2722,10 +2538,42 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165834
+          rid: 1284851050257842505
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165845
+    - rid: 1284851050257842516
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842517
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842518
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842519
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842520
       type: {class: ValidateNavMeshAction, ns: , asm: Assembly-CSharp}
       data:
         ID:
@@ -2734,10 +2582,10 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165837
+          rid: 1284851050257842508
         AI:
           rid: 1284851027505316369
-    - rid: 1284851045316165846
+    - rid: 1284851050257842521
       type: {class: LookAtAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2746,16 +2594,16 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165837
+          rid: 1284851050257842508
         Transform:
-          rid: 1284851045316165848
+          rid: 1284851050257842534
         Target:
           rid: 1284851027505316370
         Continuous:
-          rid: 1284851045316165789
+          rid: 1284851050257842535
         LimitToYAxis:
-          rid: 1284851045316165790
-    - rid: 1284851045316165847
+          rid: 1284851050257842536
+    - rid: 1284851050257842522
       type: {class: NavigateToTargetAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -2764,24 +2612,112 @@ MonoBehaviour:
         Graph:
           rid: 1284850997863383245
         m_Parent:
-          rid: 1284851045316165837
+          rid: 1284851050257842508
         Agent:
           rid: 1284851027505316368
         Target:
-          rid: 1284851045316165849
+          rid: 1284851050257842537
         Speed:
-          rid: 1284851045316165792
+          rid: 1284851050257842538
         DistanceThreshold:
-          rid: 1284851045316165793
+          rid: 1284851050257842539
         AnimatorSpeedParam:
-          rid: 1284851045316165794
+          rid: 1284851050257842540
         SlowDownDistance:
-          rid: 1284851045316165795
+          rid: 1284851050257842541
         m_TargetPositionMode:
-          rid: 1284851045316165796
+          rid: 1284851050257842542
         FailIfUnreachable:
-          rid: 1284851045316165797
-    - rid: 1284851045316165848
+          rid: 1284851050257842543
+    - rid: 1284851050257842523
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842524
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842525
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.ConditionOperator, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842526
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842527
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842528
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1.5
+    - rid: 1284851050257842529
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: Velocity
+    - rid: 1284851050257842530
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842531
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842532
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 2
+    - rid: 1284851050257842533
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 8
+    - rid: 1284851050257842534
       type: {class: 'GameObjectToComponentBlackboardVariable`1[[UnityEngine.Transform, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -2791,7 +2727,23 @@ MonoBehaviour:
         m_Value: {fileID: 0}
         m_LinkedVariable:
           rid: 1284851027505316368
-    - rid: 1284851045316165849
+    - rid: 1284851050257842535
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842536
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842537
       type: {class: 'ComponentToGameObjectBlackboardVariable`1[[UnityEngine.Transform, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -2801,6 +2753,54 @@ MonoBehaviour:
         m_Value: {fileID: 0}
         m_LinkedVariable:
           rid: 1284851027505316370
+    - rid: 1284851050257842538
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 2
+    - rid: 1284851050257842539
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0.5
+    - rid: 1284851050257842540
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: Velocity
+    - rid: 1284851050257842541
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 1284851050257842542
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.NavigateToTargetAction/TargetPositionMode, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 1284851050257842543
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
 --- !u!114 &4297202722031140738
 MonoBehaviour:
   m_ObjectHideFlags: 1
