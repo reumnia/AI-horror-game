@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ShowGhostGameEvent : GameEventBase
+public class ShowGameEvent : GameEventBase
 {
     [SerializeField] private GameObject _ghostObject;
     [SerializeField] private bool _isDestroyAfterFinished;

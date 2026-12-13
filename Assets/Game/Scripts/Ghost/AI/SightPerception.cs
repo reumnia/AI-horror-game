@@ -9,6 +9,9 @@ public class SightPerception : MonoBehaviour
     [SerializeField] private float _viewAngle = 70f;
     [SerializeField] private float _checkInterval = 0.1f;
     [SerializeField] private float _navMeshSnapRadius = 3f;
+    [SerializeField] private float _targetHeight = 1f;
+    [SerializeField] private float _closeAwarenessRadius = 3f;
+    [SerializeField] private float _loseSightDelay = 0.75f;
     [SerializeField] LayerMask _targetLayer;
     [SerializeField] LayerMask _obstacleLayer;
 
@@ -16,6 +19,7 @@ public class SightPerception : MonoBehaviour
     public Vector3 LastSeenPosition { get; private set; }
 
     private float _timer;
+    private float _lastSeenTime = float.NegativeInfinity;
     private PlayerCharacter _player;
 
     private void Awake()
@@ -35,16 +39,24 @@ public class SightPerception : MonoBehaviour
         }
         _timer = _checkInterval;
 
-        CanSeePlayer = CheckSight();
-        if (CanSeePlayer)
+        if (_player != null && _player.IsHiding)
         {
+            _lastSeenTime = float.NegativeInfinity;
+        }
+        else if (CheckSight())
+        {
+            _lastSeenTime = Time.time;
             LastSeenPosition = SnapToNavMesh(_target.position);
         }
+
+        CanSeePlayer = Time.time - _lastSeenTime <= _loseSightDelay;
     }
+
     public void SetLastSeenPosition(Vector3 position)
     {
         LastSeenPosition = SnapToNavMesh(position);
         CanSeePlayer = false;
+        _lastSeenTime = float.NegativeInfinity;
     }
 
     private Vector3 SnapToNavMesh(Vector3 position)
@@ -68,20 +80,27 @@ public class SightPerception : MonoBehaviour
             return false;
         }
 
-        Vector3 dirToTarget = _target.position - _eyePosition.position;
+        Vector3 targetPoint = _target.position + Vector3.up * _targetHeight;
+        Vector3 dirToTarget = targetPoint - _eyePosition.position;
         float distance = dirToTarget.magnitude;
+        if (distance < 0.01f)
+        {
+            return true;
+        }
+
         if (distance > _viewDistance)
         {
             return false;
         }
 
-        if (Vector3.Angle(_eyePosition.forward, dirToTarget) > _viewAngle * 0.5f)
+        bool isClose = distance <= _closeAwarenessRadius;
+        if (!isClose && Vector3.Angle(_eyePosition.forward, dirToTarget) > _viewAngle * 0.5f)
         {
             return false;
         }
 
         int combinedMask = _targetLayer | _obstacleLayer;
-        if (Physics.Raycast(_eyePosition.position, dirToTarget.normalized, out RaycastHit hit, _viewDistance, combinedMask))
+        if (Physics.Raycast(_eyePosition.position, dirToTarget / distance, out RaycastHit hit, _viewDistance, combinedMask))
         {
             return hit.transform == _target || hit.transform.IsChildOf(_target);
         }
@@ -103,5 +122,8 @@ public class SightPerception : MonoBehaviour
 
         Gizmos.DrawRay(_eyePosition.position, left * _viewDistance);
         Gizmos.DrawRay(_eyePosition.position, right * _viewDistance);
+
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(_eyePosition.position, _closeAwarenessRadius);
     }
 }

@@ -6,6 +6,7 @@ public class PlayerCharacter : MonoBehaviour
     [SerializeField] private InventoryManager _inventory;
     [SerializeField] private CameraManager _camera;
     [SerializeField] private Flashlight _flashlight;
+    [SerializeField] private PlayerDeathSequence _deathSequence;
 
     public Flashlight Flashlight => _flashlight;
     public PlayerCharacterMovement Movement => _movement;
@@ -15,13 +16,32 @@ public class PlayerCharacter : MonoBehaviour
     private CharacterController _controller;
     public HideCloset CurrentHideSpot {get; private set;}
     public bool IsHiding { get; private set; }
+    public bool IsDead { get; private set; }
     public void Death()
     {
-        Debug.Log("Lose!");
+        if (IsDead)
+        {
+            return;
+        }
+        IsDead = true;
+        SetControlEnabled(false);
+
+        if (_deathSequence != null)
+        {
+            _deathSequence.PlayDeath();
+        }
+        else
+        {
+            Debug.Log("Lose!");
+        }
     }
     private void Awake()
     {
         _controller = GetComponent<CharacterController>();
+        if (_deathSequence == null)
+        {
+            _deathSequence = GetComponent<PlayerDeathSequence>();
+        }
     }
     private void Update()
     {
