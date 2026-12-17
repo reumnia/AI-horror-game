@@ -30,10 +30,6 @@ public class PlayerCharacter : MonoBehaviour
         {
             _deathSequence.PlayDeath();
         }
-        else
-        {
-            Debug.Log("Lose!");
-        }
     }
     private void Awake()
     {

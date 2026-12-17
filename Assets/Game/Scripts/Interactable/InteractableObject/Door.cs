@@ -15,6 +15,9 @@ public abstract class Door : MonoBehaviour, IInteractable
     protected bool _isAnimating;
     public string Name => _name;
     public bool IsAnimating => _isAnimating;
+    public bool IsOpen => _isOpen;
+    public bool IsLocked => _isLocked;
+    public string KeyID => _keyID;
     [ContextMenu("Interact Door")]
     public void Interact(PlayerCharacter playerCharacter)
     {

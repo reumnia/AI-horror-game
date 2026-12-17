@@ -36,7 +36,6 @@ public class GhostAIController : MonoBehaviour
             _animator = GetComponentInChildren<Animator>();
         }
     }
-
     private void OnEnable()
     {
         _hasCaughtTarget = false;

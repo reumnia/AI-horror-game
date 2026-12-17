@@ -22,7 +22,8 @@ public class Flashlight : MonoBehaviour
     private float _batteryLevel;
     public bool HasFlashlight => _owner.Inventory.CheckItemExists("Flashlight");
     public bool HasBattery => _batteryLevel > 0;
-
+    public float BatteryNormalized => _initialBatteryLevel > 0f ? _batteryLevel / _initialBatteryLevel : 0f;
+    public bool IsOn => _light != null && _light.enabled;
     private void Awake()
     {
         _batteryLevel = _initialBatteryLevel;
